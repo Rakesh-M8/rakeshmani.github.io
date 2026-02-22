@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rakesh Mani | IBM i Developer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #0f172a;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+header {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #1e293b, #0f172a);
+    text-align: center;
+}
+
+header h1 {
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+header span {
+    color: #38bdf8;
+}
+
+header p {
+    margin-top: 20px;
+    font-size: 1.2rem;
+    color: #cbd5e1;
+}
+
+.btn {
+    margin-top: 30px;
+    padding: 12px 25px;
+    background: #38bdf8;
+    color: #000;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #0ea5e9;
+    transform: scale(1.05);
+}
+
+section {
+    padding: 80px 10%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 2rem;
+    color: #38bdf8;
+}
+
+.about p {
+    text-align: center;
+    max-width: 800px;
+    margin: auto;
+    color: #cbd5e1;
+}
+
+.skills {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+    text-align: center;
+}
+
+.skill-box {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.skill-box:hover {
+    background: #334155;
+    transform: translateY(-5px);
+}
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.project-card {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 20px;
+    transition: 0.4s;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    background: #334155;
+}
+
+.project-card h3 {
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+.project-card p {
+    color: #cbd5e1;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #020617;
+    color: #94a3b8;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Hi, I'm <span>Rakesh Mani</span></h1>
+    <p>Senior IBM i Developer | RPGLE | DB2 | REST APIs | CI/CD</p>
+    <a href="#projects" class="btn">View My Work</a>
+</header>
+
+<section class="about">
+    <h2 class="section-title">About Me</h2>
+    <p>
+        IBM i Developer with strong expertise in RPGLE, CLLE, DB2, API Integration,
+        and IBM i architecture. Experienced in modernizing legacy systems,
+        implementing REST APIs, and building CI/CD pipelines for enterprise environments.
+    </p>
+</section>
+
+<section>
+    <h2 class="section-title">Technical Skills</h2>
+    <div class="skills">
+        <div class="skill-box">RPGLE</div>
+        <div class="skill-box">CLLE</div>
+        <div class="skill-box">DB2</div>
+        <div class="skill-box">IBM i</div>
+        <div class="skill-box">REST APIs</div>
+        <div class="skill-box">JSON</div>
+        <div class="skill-box">TYPESCRIPT</div>
+        <div class="skill-box">Git</div>
+         <div class="skill-box">HL7</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="section-title">Featured Projects</h2>
+    <div class="projects">
+
+        <div class="project-card">
+            <h3>External API Integration in RPGLE</h3>
+            <p>
+                Designed and implemented secure REST API calls from IBM i
+                using HTTP APIs, handled timeouts, retries, and JSON parsing.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <h3>IBM i CI/CD Pipeline</h3>
+            <p>
+                Built automated deployment pipeline integrating Git,
+                Jenkins, and IBM i for seamless code promotion.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <h3>Retail System Modernization</h3>
+            <p>
+                Refactored legacy RPG programs, optimized DB2 queries,
+                improved performance by 35%.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    © 2026 Rakesh Mani | Built with Passion for Technology
+</footer>
+
+</body>
+</html>
